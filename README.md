@@ -1,2 +1,5 @@
-# Zeus Espeteria — protótipo v1
+# Zeus Espeteria — versão 1.2.4
 Hospede os arquivos na raiz de um repositório GitHub Pages. Sem configuração Firebase, funciona em modo local de demonstração. Os dados locais não são migrados automaticamente para a nuvem. Para produção: crie projeto Firebase, habilite Authentication e Email/Password, crie usuário, crie Firestore, publique firestore.rules e preencha config.js com a configuração Web. A mesma conta pode acessar os mesmos dados em vários aparelhos online. Não há suporte a vendas offline na nuvem. O armazenamento em um único documento é provisório e limitado a 1 MiB; migrar para coleções antes de uso prolongado. Não há perfis de funcionários ainda. Backup JSON exportável, sem restauração automática. Testar antes de usar com vendas reais.
+
+
+Acesso persistente: conecte cada aparelho uma vez com a mesma conta Firebase. A sessão é mantida no navegador até desconectar em Ajustes ou perder a sessão. Não há senha embutida no código. Aparelhos compartilhados devem ser desconectados quando necessário.
