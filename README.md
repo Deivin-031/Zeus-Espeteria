@@ -3,3 +3,14 @@ Hospede os arquivos na raiz de um repositório GitHub Pages. Sem configuração 
 
 
 Acesso persistente: conecte cada aparelho uma vez com a mesma conta Firebase. A sessão é mantida no navegador até desconectar em Ajustes ou perder a sessão. Não há senha embutida no código. Aparelhos compartilhados devem ser desconectados quando necessário.
+
+
+## Versão 1.3.0
+- Edição do nome da comanda aberta.
+- Transferência de comandas abertas ou pendentes para uma única comanda, sem nova baixa de estoque e preservando a origem dos itens.
+- Comandas podem ser deixadas para pagamento posterior e consultadas em uma nova aba.
+- Comandas pendentes podem receber novos itens em dias posteriores.
+- Registro do pagamento na data em que for recebido, mantendo a data original de cada item vendido.
+- Relatórios distinguem vendas, pagamentos recebidos e saldo de comandas a pagar.
+- Encerramento do expediente bloqueado enquanto houver comandas abertas não transferidas para pagamento posterior.
+- Nenhuma limpeza ou migração destrutiva dos dados existentes.
