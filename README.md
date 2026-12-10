@@ -21,3 +21,10 @@ Acesso persistente: conecte cada aparelho uma vez com a mesma conta Firebase. A 
 - Correções registradas como ajuste de estoque, sem gerar gasto nem ser contabilizadas como perda.
 - Histórico de movimentações identifica entradas, saídas, perdas e correções.
 - Movimentações antigas sem classificação podem ser reclassificadas sem alterar o saldo atual.
+
+
+## Versão 1.3.2
+- Na entrada de estoque, a quantidade informada gera uma estimativa do valor da reposição com base no custo unitário cadastrado.
+- O valor realmente pago continua opcional e pode ser informado/alterado manualmente.
+- Se registrar somente a quantidade, o custo unitário existente é preservado e nenhum gasto de reposição é lançado.
+- Se informar o valor pago, é possível registrar em Gastos e, separadamente, atualizar o custo unitário para as próximas vendas.
