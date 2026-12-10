@@ -14,3 +14,10 @@ Acesso persistente: conecte cada aparelho uma vez com a mesma conta Firebase. A 
 - Relatórios distinguem vendas, pagamentos recebidos e saldo de comandas a pagar.
 - Encerramento do expediente bloqueado enquanto houver comandas abertas não transferidas para pagamento posterior.
 - Nenhuma limpeza ou migração destrutiva dos dados existentes.
+
+
+## Versão 1.3.1
+- Estoque com ações separadas para entrada, saída, perda e correção da quantidade física.
+- Correções registradas como ajuste de estoque, sem gerar gasto nem ser contabilizadas como perda.
+- Histórico de movimentações identifica entradas, saídas, perdas e correções.
+- Movimentações antigas sem classificação podem ser reclassificadas sem alterar o saldo atual.
